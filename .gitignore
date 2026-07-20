@@ -1,7 +1,7 @@
 .agents/
 .codex/
-authetication/backend/.env
-authetication/backend/__pycache__/
-authetication/backend/app/__pycache__/
-authetication/frontend/node_modules/
-authetication/frontend/dist/
+authentication/backend/.env
+authentication/backend/__pycache__/
+authentication/backend/app/__pycache__/
+authentication/frontend/node_modules/
+authentication/frontend/dist/

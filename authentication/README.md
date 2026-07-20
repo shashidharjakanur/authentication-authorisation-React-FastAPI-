@@ -1,4 +1,4 @@
-# Authetication Demo
+# Authentication Demo
 
 This project contains a small full-stack authentication and authorization demo:
 
@@ -9,7 +9,7 @@ This project contains a small full-stack authentication and authorization demo:
 ## Folder Structure
 
 ```text
-authetication/
+authentication/
   backend/
     app/
     data/
@@ -27,7 +27,7 @@ authetication/
 ## Run Backend
 
 ```bash
-cd authetication/backend
+cd authentication/backend
 python -m pip install -r requirements.txt
 python -m uvicorn app.main:app --reload
 ```
@@ -45,7 +45,7 @@ If PowerShell says `uvicorn` is not recognized, use `python -m uvicorn` as shown
 ## Run Frontend
 
 ```bash
-cd authetication/frontend
+cd authentication/frontend
 npm install
 npm run dev
 ```
