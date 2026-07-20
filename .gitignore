@@ -1,0 +1,7 @@
+.agents/
+.codex/
+authetication/backend/.env
+authetication/backend/__pycache__/
+authetication/backend/app/__pycache__/
+authetication/frontend/node_modules/
+authetication/frontend/dist/

@@ -1,0 +1,14 @@
+[
+  {
+    "username": "alice",
+    "full_name": "Alice Johnson",
+    "role": "user",
+    "password_hash": "4e40e8ffe0ee32fa53e139147ed559229a5930f89c2204706fc174beb36210b3"
+  },
+  {
+    "username": "admin",
+    "full_name": "Admin User",
+    "role": "admin",
+    "password_hash": "240be518fabd2724ddb6f04eeb1da5967448d7e831c08c8fa822809f74c720a9"
+  }
+]

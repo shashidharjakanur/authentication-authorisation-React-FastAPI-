@@ -1,0 +1,162 @@
+:root {
+  font-family: "Trebuchet MS", "Segoe UI", sans-serif;
+  color: #14213d;
+  background:
+    radial-gradient(circle at top, rgba(244, 162, 97, 0.55), transparent 32%),
+    linear-gradient(135deg, #f7ede2 0%, #e9f5db 45%, #d9edff 100%);
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  min-height: 100%;
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+}
+
+button,
+input {
+  font: inherit;
+}
+
+.page-shell {
+  min-height: 100vh;
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 24px;
+  overflow: hidden;
+}
+
+.orb {
+  position: absolute;
+  border-radius: 999px;
+  filter: blur(12px);
+  opacity: 0.55;
+}
+
+.orb-one {
+  top: 10%;
+  left: 8%;
+  width: 220px;
+  height: 220px;
+  background: rgba(255, 183, 3, 0.24);
+}
+
+.orb-two {
+  right: 8%;
+  bottom: 8%;
+  width: 260px;
+  height: 260px;
+  background: rgba(42, 157, 143, 0.22);
+}
+
+.card {
+  position: relative;
+  z-index: 1;
+  width: min(100%, 520px);
+  padding: 32px;
+  border-radius: 24px;
+  background: rgba(255, 255, 255, 0.88);
+  backdrop-filter: blur(10px);
+  box-shadow: 0 24px 60px rgba(20, 33, 61, 0.12);
+}
+
+.eyebrow {
+  margin: 0 0 12px;
+  text-transform: uppercase;
+  letter-spacing: 0.18em;
+  font-size: 0.76rem;
+  color: #e76f51;
+}
+
+h1 {
+  margin: 0;
+  font-size: clamp(2rem, 3vw, 2.6rem);
+}
+
+.description {
+  margin: 12px 0 24px;
+  line-height: 1.6;
+}
+
+.status-card {
+  text-align: center;
+}
+
+.form,
+.actions {
+  display: grid;
+  gap: 16px;
+}
+
+.form label {
+  display: grid;
+  gap: 8px;
+  font-weight: 600;
+}
+
+input {
+  padding: 12px 14px;
+  border: 1px solid #cdd7e1;
+  border-radius: 12px;
+  background: #fff;
+}
+
+button {
+  border: none;
+  border-radius: 999px;
+  padding: 12px 18px;
+  background: #14213d;
+  color: #fff;
+  cursor: pointer;
+  transition: transform 120ms ease, opacity 120ms ease;
+}
+
+button:hover {
+  transform: translateY(-1px);
+}
+
+button:disabled {
+  cursor: wait;
+  opacity: 0.7;
+  transform: none;
+}
+
+.secondary {
+  background: #6c757d;
+}
+
+.success,
+.error {
+  margin: 18px 0 0;
+  padding: 12px 14px;
+  border-radius: 12px;
+}
+
+.success {
+  background: #e9f9ee;
+  color: #216e39;
+}
+
+.error {
+  background: #fdecea;
+  color: #b42318;
+}
+
+.demo-users {
+  margin-top: 24px;
+  padding-top: 20px;
+  border-top: 1px solid #d8dee9;
+}
+
+.demo-users ul {
+  margin: 10px 0 0;
+  padding-left: 18px;
+}
