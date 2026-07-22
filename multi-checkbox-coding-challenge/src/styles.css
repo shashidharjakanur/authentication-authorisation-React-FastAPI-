@@ -1,0 +1,184 @@
+@import url("https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@600;700&display=swap");
+
+:root {
+  font-family: "DM Sans", sans-serif;
+  color: #18201b;
+  background: #e9efe9;
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  min-width: 320px;
+  min-height: 100vh;
+}
+
+button,
+input {
+  font: inherit;
+}
+
+.app-shell {
+  min-height: 100vh;
+  display: grid;
+  grid-template-columns: minmax(280px, 0.8fr) minmax(420px, 1.2fr);
+  gap: clamp(3rem, 8vw, 8rem);
+  align-items: center;
+  max-width: 1180px;
+  margin: 0 auto;
+  padding: clamp(2rem, 6vw, 5rem);
+}
+
+.intro__tag,
+.eyebrow {
+  margin: 0 0 0.7rem;
+  color: #16764a;
+  font-size: 0.72rem;
+  font-weight: 700;
+  letter-spacing: 0.16em;
+}
+
+.intro h1 {
+  margin: 0;
+  font-family: "Space Grotesk", sans-serif;
+  font-size: clamp(2.7rem, 5vw, 5.3rem);
+  line-height: 0.98;
+  letter-spacing: -0.055em;
+}
+
+.intro > p:last-child {
+  max-width: 33rem;
+  margin: 1.8rem 0 0;
+  color: #526057;
+  font-size: 1.05rem;
+  line-height: 1.7;
+}
+
+.tree-card {
+  position: relative;
+  padding: clamp(1.5rem, 4vw, 2.6rem);
+  overflow: hidden;
+  border: 1px solid rgba(24, 32, 27, 0.12);
+  border-radius: 24px;
+  background: rgba(255, 255, 252, 0.88);
+  box-shadow: 0 24px 80px rgba(28, 48, 35, 0.12);
+  backdrop-filter: blur(12px);
+}
+
+.tree-card::before {
+  content: "";
+  position: absolute;
+  width: 12rem;
+  height: 12rem;
+  top: -7rem;
+  right: -5rem;
+  border-radius: 50%;
+  background: #a7e1bd;
+  filter: blur(2px);
+  opacity: 0.45;
+}
+
+.tree-card__heading {
+  position: relative;
+  display: flex;
+  justify-content: space-between;
+  gap: 1rem;
+  align-items: flex-start;
+  padding-bottom: 1.35rem;
+  border-bottom: 1px solid #dce4de;
+}
+
+.tree-card h2 {
+  margin: 0;
+  font-family: "Space Grotesk", sans-serif;
+  font-size: clamp(1.35rem, 3vw, 1.8rem);
+  letter-spacing: -0.03em;
+}
+
+.selection-count {
+  flex: 0 0 auto;
+  padding: 0.5rem 0.75rem;
+  border-radius: 999px;
+  color: #176642;
+  background: #e3f4e9;
+  font-size: 0.78rem;
+  font-weight: 700;
+}
+
+.checkbox-tree,
+.checkbox-children {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+.checkbox-tree {
+  padding-top: 1rem;
+}
+
+.checkbox-children {
+  position: relative;
+  margin-left: 0.65rem;
+  padding-left: 1.5rem;
+}
+
+.checkbox-children::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  bottom: 0.75rem;
+  left: 0.25rem;
+  width: 1px;
+  background: #d7e0d9;
+}
+
+.checkbox-node {
+  padding: 0.22rem 0;
+}
+
+.checkbox-label {
+  display: inline-flex;
+  gap: 0.7rem;
+  align-items: center;
+  min-height: 2.15rem;
+  padding: 0.3rem 0.55rem;
+  border-radius: 8px;
+  cursor: pointer;
+  font-weight: 500;
+  transition: background-color 160ms ease, color 160ms ease;
+}
+
+.checkbox-label:hover {
+  color: #116c42;
+  background: #eff6f1;
+}
+
+.checkbox-label input {
+  width: 1.12rem;
+  height: 1.12rem;
+  margin: 0;
+  accent-color: #168b55;
+  cursor: pointer;
+}
+
+.checkbox-label:has(input:focus-visible) {
+  outline: 3px solid rgba(22, 139, 85, 0.22);
+  outline-offset: 1px;
+}
+
+@media (max-width: 800px) {
+  .app-shell {
+    grid-template-columns: 1fr;
+    gap: 2.5rem;
+    padding: 2rem 1rem;
+  }
+
+  .intro h1 br {
+    display: none;
+  }
+}
